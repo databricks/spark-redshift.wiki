@@ -11,7 +11,7 @@ Before using spark-redshift,I insert data to redshift via jdbc.But its speed is 
 I have set the values of aws_access_key_id and aws_secret_access_key like  this:
 
     `val defaultParams: Map[String, String] = Map(`
-      `"url" -> "jdbc:redshift://dplatform-demo.ckawuvrbci3.us-west-2.redshift.amazonaws.com:5439/metasearch?user=root&password=Derby2015",`
+      `"url" -> "jdbc:redshift://demo.ckawuvrbci3.us-west-2.redshift.amazonaws.com:5439/metasearch?user=demo&password=demo2015",`
       `"tempdir" -> "s3://s3-derbymapreduce-tokyo/redshift-temp",`
       `"dbtable" -> "hotelDim",`
       `"aws_access_key_id" -> "sdsxxxxxxxxdsdsds",`
