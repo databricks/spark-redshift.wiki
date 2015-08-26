@@ -18,12 +18,14 @@ I have set the values of aws_access_key_id and aws_secret_access_key like  this:
       `"aws_secret_access_key" -> "qn131dsdwrrewrwIPjfzC9XM0wvv7EZLfx8jt9"）`
     `hotelDF.write.format("com.databricks.spark.redshift").options(defaultParams).mode("overwrite").save()`
 
-I don't known why and could somebody point out what wrong is.
+I had even create a s3 credential file in ~/.aws/credential with key and secret on each spark node,but this question still happened. why? 
+
+Could somebody point out what wrong is.
 
 * My develop env:
-* 1. centos 6.5
-* 1. jdk7-u79
-* 1. scala-2.10.4
-* 1. spark-1.4.1(integrated cdh5.4.4)
-* 1. spark cluser includes 1 master and 2 slaves
-* 1. exacutor memory:1g
+* centos 6.5
+* jdk7-u79
+* scala-2.10.4
+* spark-1.4.1(integrated cdh5.4.4)
+* spark cluser includes 1 master and 2 slaves
+* exacutor memory:1g
