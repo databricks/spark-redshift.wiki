@@ -21,9 +21,9 @@ I have set the values of aws_access_key_id and aws_secret_access_key like  this:
 I don't known why and could somebody point out what wrong is.
 
 My develop env:
-centos 6.5
-jdk7-u79
-scala-2.10.4
-spark-1.4.1(integrated cdh5.4.4)
-spark cluser includes 1 master and 2 slaves
-exacutor memory:1g
+1. centos 6.5
+1. jdk7-u79
+1. scala-2.10.4
+1. spark-1.4.1(integrated cdh5.4.4)
+1. spark cluser includes 1 master and 2 slaves
+1. exacutor memory:1g
